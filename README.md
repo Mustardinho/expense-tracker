@@ -29,5 +29,6 @@ $ python expense-tracker.py add --description "Lunch" --amount 20
 
 $ python expense-tracker.py add --description "Dinner" --amount 10
 # New expense added successfully (ID: 2)
+```
 
 Project link: https://roadmap.sh/projects/expense-tracker
