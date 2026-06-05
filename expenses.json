@@ -1,0 +1,32 @@
+[
+    {
+        "ID": 1,
+        "Date": "2026-06-05",
+        "Description": "Food",
+        "Amount": "20"
+    },
+    {
+        "ID": 2,
+        "Date": "2026-06-05",
+        "Description": "Fuel",
+        "Amount": "50"
+    },
+    {
+        "ID": 3,
+        "Date": "2026-06-05",
+        "Description": "Furniture",
+        "Amount": "100"
+    },
+    {
+        "ID": 4,
+        "Date": "2026-06-05",
+        "Description": "MacBook",
+        "Amount": "1600"
+    },
+    {
+        "ID": 5,
+        "Date": "2026-06-05",
+        "Description": "Dinner",
+        "Amount": "24"
+    }
+]
